@@ -21,7 +21,7 @@ Backend RESTful API cho hệ thống quản lý tin tức, xây dựng bằng **
 
 ---
 
-## 📁 Cấu trúc dự án
+## 📁 Cấu trúc dự án.
 
 ```
 news-api/
